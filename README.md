@@ -1,7 +1,7 @@
 # SmartParking ETC + MySQL + Arduino
 
 ## Các bước chạy nhanh trên máy tính
-
+0. Download file ZIP là đủ hết rồi.
 1. Cài **XAMPP** (bật **MySQL**) và **Node.js (LTS)**.
 2. Mở **phpMyAdmin** (`http://localhost/phpmyadmin`) → chọn tab **Import** → chọn file `smart_parking.sql` → nhấn **Go**.
 3. Mở thư mục `SmartParking_MySQL` bằng **VS Code**, đổi tên `.env.example` thành `.env` (chỉnh `DB_PASSWORD` nếu MySQL của bạn có mật khẩu).
